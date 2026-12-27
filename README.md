@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/focus-cybersecurity-3fb950?style=for-the-badge&labelColor=0d1117" alt="Focus: cybersecurity" />
   <img src="https://img.shields.io/badge/also-web%20development-a371f7?style=for-the-badge&labelColor=0d1117" alt="Also: web development" />
   <img src="https://img.shields.io/badge/building-halo-8ab4ff?style=for-the-badge&labelColor=0d1117" alt="Building: Halo" />
-  <img src="https://img.shields.io/badge/os-linux-39c5cf?style=for-the-badge&logo=linux&logoColor=white&labelColor=0d1117" alt="OS: Linux" />
+  <img src="https://img.shields.io/badge/os-HaloOS%2012%20Pro%2026H2-39c5cf?style=for-the-badge&labelColor=0d1117" alt="OS: HaloOS 12 Pro 26H2" />
   <img src="https://img.shields.io/badge/discord-lccz.-58a6ff?style=for-the-badge&logo=discord&logoColor=white&labelColor=0d1117" alt="Discord: lccz." />
 </p>
 
@@ -17,7 +17,7 @@ name:      Borr
 location:  The Netherlands
 focus:     [cybersecurity, web development, bug hunting]
 building:  halo, a whole new way to use windows 11
-os:        linux
+os:        HaloOS 12 Pro 26H2
 mindset:   learn how it works. then learn how it breaks. then build it better.
 mascot:    borr 🐈 (yes, the cat on my profile picture)
 contact:   discord → lccz.
