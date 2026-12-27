@@ -1,13 +1,14 @@
 <p align="center">
-  <img src="banner.svg" alt="borr@0xBorr:~$ whoami — cybersecurity · web development · bug hunting · linux" width="100%" />
+  <img src="banner.svg" alt="borr@0xBorr:~$ whoami — pentesting · bug hunting · web dev · building halo" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/focus-cybersecurity-3fb950?style=for-the-badge&labelColor=0d1117" alt="Focus: cybersecurity" />
-  <img src="https://img.shields.io/badge/also-web%20development-a371f7?style=for-the-badge&labelColor=0d1117" alt="Also: web development" />
-  <img src="https://img.shields.io/badge/building-halo-8ab4ff?style=for-the-badge&labelColor=0d1117" alt="Building: Halo" />
-  <img src="https://img.shields.io/badge/os-HaloOS%2012%20Pro%2026H2-39c5cf?style=for-the-badge&labelColor=0d1117" alt="OS: HaloOS 12 Pro 26H2" />
-  <img src="https://img.shields.io/badge/discord-lccz.-58a6ff?style=for-the-badge&logo=discord&logoColor=white&labelColor=0d1117" alt="Discord: lccz." />
+  <img src="img/focus.svg" alt="Focus: pentesting" height="28" />
+  <img src="img/also.svg" alt="Also: bug hunting" height="28" />
+  <img src="img/web.svg" alt="Builds: web and desktop" height="28" />
+  <img src="img/halo.svg" alt="Building: Halo" height="28" />
+  <img src="img/os.svg" alt="OS: HaloOS 12 Pro 26H2" height="28" />
+  <img src="img/discord.svg" alt="Discord: lccz." height="28" />
 </p>
 
 ### `$ borr ~/.profile`
@@ -15,8 +16,8 @@
 ```yaml
 name:      Borr
 location:  The Netherlands
-focus:     [cybersecurity, web development, bug hunting]
-building:  halo, a whole new way to use windows 11
+focus:     [pentesting, bug hunting, web security]
+building:  [halo, web projects, tools i wish existed]
 os:        HaloOS 12 Pro 26H2
 mindset:   learn how it works. then learn how it breaks. then build it better.
 mascot:    borr 🐈 (yes, the cat on my profile picture)
@@ -34,17 +35,35 @@ My biggest project so far: **[Halo](https://github.com/0xBorr/halo)** replaces t
 ### `$ ls ~/toolbox`
 
 <p>
-  <img src="https://skillicons.dev/icons?i=linux,windows,git,cs,dotnet,html,css,js,java,powershell&theme=dark" alt="Linux, Windows, Git, C#, .NET, HTML, CSS, JavaScript, Java, PowerShell" />
+  <img src="img/tools.svg" alt="Linux, Windows, Git, C#, .NET, HTML, CSS, JavaScript, Java, PowerShell" />
 </p>
 
-### `$ borr ~/now.txt`
+### `$ cat ~/about.md`
 
-- 🪐 Building **Halo**, because Windows can look and feel a lot better
-- 🔐 Digging into **cybersecurity**: how systems work, and how they break
-- 🌐 Building things for the **web**
-- 🐛 Hunting for **bugs** and vulnerabilities
-- 🐧 I like working in **Linux**, and bringing its best ideas to Windows
-- 📂 This GitHub is my archive of security and web projects, scripts and experiments
+I like taking things apart to see how they work. Sometimes that ends in a bug report, sometimes in building my own version.
+
+**🔓 Break**
+- **Pentesting**: finding the way in before somebody else does, always with permission
+- **Bug hunting**: the odd input, the forgotten endpoint, the check that only happens in the browser
+- **Web security**: how logins, sessions and APIs work, and where they go wrong
+
+**🛠️ Build**
+- **[Halo](https://github.com/0xBorr/halo)**: a whole desktop for Windows 11, from the dock to the lock screen
+- **Websites and web apps**: front to back, and hard to break
+- **Scripts and small tools**: if I have to do it twice, it becomes a command
+
+**🎨 Tweak**
+- **Interfaces**: motion, details and themes, until it feels right
+- **Performance**: fewer megabytes, more frames
+- **Linux and custom desktops**: tiling, terminals and dotfiles, with the best ideas brought to Windows
+
+### `$ tail -f ~/now.log`
+
+```text
+[halo]   new styles, a new setup, smoother everything
+[sec]    practising pentesting and hunting for bugs
+[next]   making Halo faster and lighter
+```
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=LczNL&label=profile%20views&color=3fb950&style=for-the-badge" alt="Profile views" />

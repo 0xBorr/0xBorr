@@ -59,7 +59,7 @@
   </g>
 
   <!-- line 2: output -->
-  <text x="44" y="108" opacity="0" class="w">cybersecurity <tspan class="o">·</tspan> web development <tspan class="o">·</tspan> bug hunting <tspan class="o">·</tspan> linux<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.14;0.94"/></text>
+  <text x="44" y="108" opacity="0" class="w">pentesting <tspan class="o">·</tspan> bug hunting <tspan class="o">·</tspan> web dev <tspan class="o">·</tspan> building halo<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.14;0.94"/></text>
 
   <!-- line 3: borr motto -->
   <g clip-path="url(#type3)">
