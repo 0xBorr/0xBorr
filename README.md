@@ -27,10 +27,10 @@ contact:   discord → lccz.
 ### `$ ./halo --about`
 
 <p align="center">
-  <a href="https://github.com/0xBorr/halo"><img src="https://raw.githubusercontent.com/0xBorr/halo/main/docs/banner.png" alt="Halo: a whole new way to use Windows 11" width="100%" /></a>
+  <a href="https://github.com/0xBorr/halo"><img src="https://raw.githubusercontent.com/0xBorr/halo/main/docs/banner.png" alt="Halo: Windows 11, reborn" width="100%" /></a>
 </p>
 
-My biggest project so far: **[Halo](https://github.com/0xBorr/halo)** replaces the look and feel of Windows 11 with one program. Its own bar, dock, search, settings, files, notes and lock screen, and eight styles, from macOS to Hyprland.
+**Windows 11, reborn.** My biggest project so far, **[Halo](https://github.com/0xBorr/halo)**, replaces the look and feel of Windows 11 with one program. Its own bar, dock, search, settings, files, notes and lock screen, and eight styles, from macOS to Hyprland.
 
 ### `$ ls ~/toolbox`
 
@@ -48,7 +48,7 @@ I like taking things apart to see how they work. Sometimes that ends in a bug re
 - **Web security**: how logins, sessions and APIs work, and where they go wrong
 
 **🛠️ Build**
-- **[Halo](https://github.com/0xBorr/halo)**: a whole desktop for Windows 11, from the dock to the lock screen
+- **[Halo](https://github.com/0xBorr/halo)**: Windows 11, reborn, from the dock to the lock screen
 - **Websites and web apps**: front to back, and hard to break
 - **Scripts and small tools**: if I have to do it twice, it becomes a command
 
